@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>十款小批量降本与询价</title>
+<style>
+*{box-sizing:border-box}html{scroll-padding-top:20px}
+body{margin:0;background:#f6f5ef;color:#19383a;font:16px/1.7 system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+main{max-width:1250px;margin:auto;padding:0 clamp(14px,4vw,49px) 56px}
+header,nav,.stripe,.tags,.flex{display:flex;flex-wrap:wrap;align-items:center;gap:11px}
+header,.stripe,.flex{justify-content:space-between}
+header{min-height:74px;border-bottom:1px solid #d1dcd6;padding:14px 0}
+header b,small{font:600 13px/1.65 ui-monospace,monospace;letter-spacing:1px;color:#28615a}
+a{color:#185f58;text-underline-offset:.22em}nav a{font-size:14px;text-decoration:none}
+a:hover{text-decoration:underline}h1,h2,h3{line-height:1.24;letter-spacing:-.025em}
+h1{font-size:clamp(34px,4.4vw,55px);margin:10px 0 19px}
+h2{font-size:clamp(23px,3vw,30px);margin:9px 0 14px}
+h3{font-size:21px;margin:6px 0 7px}p{margin:6px 0 15px}strong{color:#15685e}
+section{margin:28px 0}.start{padding:15px 0 0;display:grid;grid-template-columns:1.48fr 1fr;align-items:center;gap:32px}
+.start p{max-width:640px}.box,article{background:white;padding:clamp(17px,2.3vw,28px);border-radius:19px;border:1px solid #dbe3dd}
+.note{background:#ffebcf;color:#71391d;padding:14px 18px;border-radius:13px;font-size:15px}
+.box p:last-child,article p:last-child{margin-bottom:0}
+.pill,button{background:#1e5752;color:white;font-weight:600;border:0;padding:10px 16px;border-radius:11px;font-size:15px;cursor:pointer;text-decoration:none}
+.alt{color:#154f49;background:#e0f0ea}.tags{margin:17px 0}
+.dark{background:#143d3f;color:#fafff7;padding:24px;border-radius:18px}.dark strong,.dark small{color:#c6ebbd}
+.dark p{font-size:15px;padding:8px 0;margin:0}.dark p+p{border-top:1px solid #ffffff40}
+.scroll{overflow:auto}table{border-collapse:separate;border-spacing:0;min-width:950px;width:100%;font-size:14px;font-variant-numeric:tabular-nums;white-space:nowrap}
+td,th{padding:11px 9px;text-align:right;border-bottom:1px solid #e0e7e3}th:first-child{text-align:left;position:sticky;left:0;background:white}thead th,thead th:first-child{background:#e7f0eb}
+td:nth-child(4){font-weight:700}td:nth-child(7){background:#f2f6ee}
+.sub,summary,li,article p{font-size:14px;color:#445c5b}summary{cursor:pointer;font-weight:650;color:#17675c}
+.form,.grid,.outputs{display:grid;gap:14px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.form{grid-template-columns:repeat(4,minmax(0,1fr));margin:15px 0}
+.form label{font-size:14px;font-weight:600}input,select,textarea{font:inherit;width:100%;display:block;border:1px solid #bdcec9;color:#243b40;background:#fffaf0;padding:9px 10px;border-radius:8px;min-width:0}
+input:invalid{border-color:#aa4219}textarea{background:#f6f7f3;resize:vertical;font-size:15px}
+.outputs{grid-template-columns:repeat(4,minmax(0,1fr))}.outputs>span{padding:14px 16px;background:#edf4ec;border-radius:13px;font-size:13px}
+.outputs b{display:block;font-size:23px;overflow-wrap:anywhere}.stripe{padding:10px 0;border-top:1px solid #d9e0dc;font-size:14px;margin-top:10px;font-weight:650}
+.cover{display:grid;grid-template-columns:117px 1fr;align-items:center;gap:17px}
+.cover img,.mouse{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:16px;background:#eef2f1}
+.mouse{text-align:center;padding-top:21%;font-size:24px;font-weight:bold}
+article details p{margin-top:8px}article:target{outline:3px solid #6bae9d}
+li+li{margin-top:7px}ul,ol{padding-left:1.4em}output{display:block;margin:12px 0}
+@media(max-width:920px){.start,.grid{grid-template-columns:1fr}.form,.outputs{grid-template-columns:1fr 1fr}.start{gap:7px}}
+@media(max-width:530px){.cover{grid-template-columns:78px 1fr;gap:12px}.outputs b{font-size:19px}.form{gap:9px}.mouse{font-size:17px}nav{gap:7px}}
+@media print{body{background:white;font-size:10pt}main{max-width:none;padding:0}.tags,nav,button,#calc{display:none}
+.grid,.start{display:block}article,.box{padding:12px;break-inside:avoid}.scroll{overflow:visible}table{min-width:0;font-size:8pt}
+td,th{white-space:normal;padding:4px}h2{break-after:avoid}.dark,.dark strong,.dark small{color:#163b3f;background:#fff}}
+</style></head>
+<body><main>
+<header><b>PAW LAB　/　COST STUDY　·　2026.12.25</b><nav>
+<a href="#costs">十款对照</a><a href="#calc">倒推采购价</a><a href="#kits">逐款验样</a><a href="#how">计算口径</a></nav></header>
+<section class="start"><div><small>每款 1–10 台　/　售价 ¥60–70</small>
+<h1>30 元以内，<br>先看哪款值得打样。</h1>
+<p>保留原图自制，十款都超出预算。七款共用的主控单板原估就要 32 元。首批不建议开模或定制主板：先找有现模、可按要求交付整机的工厂，拿一台核对后再决定是否补到十台。</p>
+<div class="tags"><a class="pill" href="{{book}}" download>可改价 Excel</a><a class="pill alt" href="{{request}}" download>工厂询价单</a><a class="pill alt" href="{{trial}}" download>首轮试印包</a></div>
+</div><aside class="dark"><small>优先次序　/　均未核样</small>
+<p><strong>01　先问避障球：</strong>核实是接触前避障，还是碰墙后才换向。后者不接受。</p>
+<p><strong>02　再问八孔盒：</strong>询价线索是充电版，要求按四上四侧、三节 AA 和原定时另报。</p>
+<p><strong>03　有条件议价：</strong>轨道器只问一主三辅；猫头只问带感应。两款按常规价都超出 30 元，不能以促销价做长期预算。</p>
+</aside></section>
+<div class="note"><b>目前没有一款已确认同等且达标。</b> 价格取自项目原表、公开搜索摘要和本页预算假设。未获得工厂书面报价、实物性能数据或销售授权。相近品仅用于判断是否值得询价，不能替换原打印图或套用原固件和仿真。</div>
+<section id="costs" class="box"><small>01　/　每台出厂测算，人民币</small>
+<h2>同图自制和成套供货分开看</h2>
+<p>×10 表示同款做十台时的单台成本。省版不改壳、不减传感器、不减保护；每款各做 10 台，平均每台预计少支出 <strong>¥{{saving}}</strong>。点击款名查看未满足项。</p>
+<div class="scroll"><table><thead><tr><th>款式</th><th>常规自制×10</th><th>省版×1</th><th>省版×10</th><th>自制省/台×10</th><th>相近品×1</th><th>相近品×10</th><th>整机限价×10</th><th>线索状态</th></tr></thead>
+<tbody>{{entries}}</tbody></table></div>
+<p><strong>这 {{saving}} 元是怎么省的？</strong> 按每款各十台等权计算，约 {{recipe}} 元来自切片路径，{{pools}} 元来自辅料按整包分摊，{{repriced}} 元来自同材同色询价目标。后两项要等分包装机与供应商回价，不是已落袋的节省。</p>
+<p class="sub">整机限价：假设目标为 30 元，扣除本地复检、包装补差、补件、损耗和准备费后，能支付给工厂的完整套件单价上限。不是供应商现价。“待同规格价”不是零成本。整机的参考成本不是同图自制能达到的价。</p></section>
+<section class="box"><small>先打样 · 不要一次下整批</small><h2>先印 {{pieces}} 件，约 {{partial}} g</h2>
+<p>九款各做一整套预计要 {{full}} g。把关键配合件先印一件，确认轴孔、轴承、弹簧和灯位再补齐。首轮合格件可以留用，推迟的用料不是每台永久节省。智能鼠直接核底车，不另做壳。</p>
+<div class="tags"><a class="pill" href="{{trial}}" download>首轮 STL 与订单</a><a class="pill alt" href="{{shop}}" download>53 种零件代打询价表</a><a class="pill alt" href="{{pilot}}" download>内部用料与合单表</a></div>
+<p class="sub">只把试印包或必要的比价表交给打印店。整套降本包包含内部成本和谈判限价，不要整包外发。未通过封样和安全试验前不能出货。</p>
+<p><b>飞碟单独处理：</b>原转台限位片与主板之间断开 4 mm，原下壳有三条非流形边。为避免白印，试印包中转台已补连接，整套时请用 <a href="UFO试制/turret.stl" download>试制转台</a> 和 <a href="UFO试制/base.stl" download>试制下壳</a> 替换旧同名件，不是多印一份。去掉了底壳的零面积面与重叠薄片；转台仅增约 0.06 g，外形包络不变。两件已通过网格检查及原六口运动、转台扫掠和限位接触计算，仍须实物试装。其他件沿用原图。</p></section>
+<section id="calc" class="box"><small>02　/　先定上限，再问工厂</small><h2>回价值得继续谈吗？</h2>
+<p class="sub">选款后调整批量、目标和回价，改动即时计算，不自动保存。这里的回价须包含全套机身、动力、供电、配件、装配、厂测和基本包装。收到报价后请写入 Excel 留档。</p>
+<form class="form" id="form">
+<label>产品<select id="item"></select></label>
+<label>本款台数<input id="qty" type="number" value="10" min="1" max="10" required></label>
+<label>目标上限（元）<input id="target" type="number" min="20" max="30" step=".01" value="30" required></label>
+<label>预期零售价<input id="sale" type="number" min="60" max="70" step=".01" value="65" required></label>
+<label>整机单价 / 元<input type="number" id="price" placeholder="待回价" min=".01" step=".01" max="100000"></label>
+<label>起订量 / 台<input type="number" id="minimum" placeholder="待确认" min="1" max="999999"></label>
+<label>一次性开模（整款）<input type="number" id="mold" placeholder="待确认，无则填 0" min="0" step=".01" max="100000000"></label>
+<label>一次性开发及工装<input type="number" id="nre" placeholder="待确认，无则填 0" min="0" step=".01" max="100000000"></label>
+</form>
+<div class="outputs" aria-live="polite"><span>可接受整机价，向下到分<b id="cap"></b></span><span>出厂 / 台，不含摊销<b id="factory"></b></span>
+<span>加摊销 / 台<b id="amortized"></b></span><span>售价减含摊成本 / 台<b id="space"></b></span></div>
+<output id="status" class="note"></output><p id="brief" class="sub"></p>
+<div class="flex"><h3>可复制的询价内容</h3><button type="button" id="copy">复制询价</button></div>
+<textarea id="message" rows="6" aria-label="询价内容" readonly></textarea><output id="receipt"></output>
+</section>
+<section id="kits"><small>03　/　不降规格</small><h2>逐款看价格、差异与验收</h2>
+<p class="sub">图片是原设计渲染，不是供应商实物。下单前索要对应颜色、尺寸、材质、功能视频、检测记录及内销/渠道授权。标有跨境专供、缺货、控价或授权不明的，不当作可售货源。</p>
+<div class="grid">{{cards}}</div></section>
+<section id="how" class="box"><small>04　/　能省的和不能省的</small>
+<h2>第一批怎么做</h2><ol>
+<li><b>先买一件核价，不开新模。</b>直接发「工厂询价单」，不向供应商透露售价和目标。回价若漏电池、充电保护、紧固件、包装或起订量，补齐后再算。需改色改模时另报固定费，不按零处理。</li>
+<li><b>如果必须保持原外形，按同图打样。</b>先打「首件与合单」列的小件，通过才开整套。可复用的合格首件本来就属于成品，不再加一套。跨款只合并同材同色号；电机可同厂采购但按转速、轴和负载分料。</li>
+<li><b>耗材成本不等于现金支出。</b>9 个有打印件的款式各做 1 台、没有库存时，同色同材合单仍需约 {{rolls}} 卷，按 1 kg/卷约 {{cash}} 元，余料入库；智能鼠另计底车。首样优先问按克供料和同色余料。向代打店索要含支撑和机时的总价，不能额外重复加打印费。</li>
+<li><b>实物验收优先。</b>留一台原版作对照，同灯光看色卡和轮廓、同工况测噪声、续航、反应距离和负载。建议约定色差 ΔE00≤2、外形关键尺寸按封样公差；同档噪声增幅≤2 dBA、续航不得降低。它们是拟议门槛，不是已测数据。防夹、防缠、防坠、电池保护和温升须另行验证。只做隔离台架，不在宠物身上试验。</li>
+<li><b>有连续订单再询共板。</b>电机类先问工厂有无成熟的单/双路板，报价须含主控、驱动、滤波、保护、充电管理（充电款）、插接线、烧录和测试。原板外形 21×17.8 与驱动 20.4×13 mm 是两个位置；不能把面积相加当成一块新板。新板必须另核座、端口、程序及失效停机。不要把 MCU 裸片当作完整主板。</li>
+</ol>
+<h3>成本怎么算</h3>
+<p>出厂＝（材料或完整套件＋补件＋机时＋装配测试人工）÷ 96% ＋ 合格品包装 ＋ 6 ÷ 台数。人工 30 元/小时，设备 {{machine}} 元/小时，整机损耗预留 4%；每款每批 6 元为工位准备示例，不是商家收费。厂装、厂测已随整机供货，不再重复计入，本地只加复检配套和包装补差。</p>
+<p>假设材料按用量和整包辅料分摊。普通 PETG 80→38、PLA 65→40、透明 PLA 90→65 元/kg 为比较假设，不保证指定颜色可按此价买到。原硬件的套装价格取原单或中值；未核实前不降电机、主板、电池和驱动规格。辅料容量未验证，表内可调回每包 1 台。报价未含税差、物流、平台费、推广、售后及认证，售价剩余不是净利润。</p>
+<p>开模、开发和工装费另摊：例如新增 1,000 元，一款首批只卖 10 台就多 100 元/台。已下单设备忽略沉没成本，但设备使用费仍计。不要用 1,000 台的大货价格或模具摊销量替代首批。</p>
+<h3>切片范围与复算</h3>
+<p>9 款、53 种、71 件，按原方向与原数量逐件切片两次。PrusaSlicer 2.9.0 非官方 WASM 构建，0.4 喷嘴、0.2 层高，PETG/PLA 密度 1.27/1.24。常规和试省的外壁速度、壁圈、顶底、填充密度与几何不变；试省只把填充 60→80、空移 120→160 mm/s，支撑主体间距 2.5→3.5 mm，保留三层界面。单件克重不增且时间缩短才建议试省。若出现表面痕迹或欠挤出，退回常规。</p>
+<p>支撑采用自动估算，不能替代原说明书的禁支撑区与切片预览。打印时间为通用配置预估，非实测。UFO 两列均按试制件复切，不用网格修复前的价格。智能鼠按有动力和电池的底车加三向改造，不把原车计成免费。已有工具按复用处理；新购下载器预算 14 元在 Excel「自制」最右列单独摊销，不混入出厂价。</p>
+<div class="tags"><a class="pill alt" href="{{fdm}}" download>53 种零件切片原始值</a><a class="pill alt" href="{{book}}" download>完整核价表</a></div>
+<details><summary>查看配件价格依据及排除原因</summary><ul>{{refs}}</ul></details>
+<details><summary>核价文件与复算方法</summary>
+<p>普通使用只需解压后打开本页，或在 Excel 的黄色格填入实际价格。计算器和对照表是初始预算快照，不会读取修改过的 Excel。</p>
+<p>数据来自 PawLab 七份采购与打印表、不倒翁 Mochi 采购表、智能鼠样机清单和 UFO 转塔版 README；旧版 Milo、六舵机归档与电脑小程序不重复计算。七款原估含备料，新表用实际几何切片替代备料预留，两列不可相加。</p>
+<p>维护者在项目的 CostLab 目录中运行 python3 -B build.py（需 Pillow 和 XlsxWriter，重建前将已填回价的工作簿另存）。试制飞碟两件由 python3 -B ufo_trial.py 生成（trimesh 4.12.2、numpy 1.26.4、manifold3d 4.0.0、scipy 1.13.1）。更换几何后需先运行 python3 -B slice_costs.py &lt;prusa-slicer.js 路径&gt;，使用 Playwright、Chrome 和 npm prusa-slicer@0.0.2 的 dist 文件。生成器会核对 STL 文件摘要、数量和配合件编号。python3 -B -m unittest test_costs 检查采购限价和覆盖范围。</p></details>
+</section></main>
+<script>
+const plan={{input}};
+const el=id=>document.getElementById(id);
+const val=id=>el(id).valueAsNumber;
+const yuan=v=>'¥'+(Math.round((v+1e-9)*100)/100).toFixed(2);
+const product=()=>plan.items[Number(el('item').value)];
+function recalc(){
+  const p=product(),q=val('qty'),limit=val('target'),sale=val('sale');
+  const price=val('price'),min=val('minimum'),m=val('mold'),d=val('nre');
+  const results=['cap','factory','amortized','space'];
+  results.forEach(k=>el(k).textContent='—');
+  el('receipt').textContent='';
+  el('brief').textContent=`补件 ${yuan(p.extra)}，复检及配套 ${p.minutes} 分钟，包装补差 ${yuan(p.pack)}。价格和来源均须核对，计算结果不证明性能、安全或可售性。`;
+  if(!el('form').checkValidity()){
+    el('status').textContent='请检查标红的输入，数量须为 1–10 的整数，金额最多两位小数。';
+    return;
+  }
+  const addon=p.extra+p.minutes*plan.wage/60;
+  const hold=p.pack+plan.setup/q;
+  const cap=Math.floor(((limit-hold)*(1-plan.reject)-addon)*100+1e-8)/100;
+  el('cap').textContent=yuan(cap);
+  if(!Number.isFinite(price)||!Number.isFinite(min)){
+    el('status').textContent='暂无同规格整机价或起订量，不能计算出厂价。先请工厂按下方内容回价。';return;
+  }
+  if(min>q){el('status').textContent='起订量超过本批台数。请另询样品价，不能套用大货价格。';return;}
+  const c=(price+addon)/(1-plan.reject)+hold;
+  el('factory').textContent=yuan(c);
+  let s=price>cap?`超出预算。整机至少还需谈下 ${yuan(price-cap)} / 台。`:'仅价格有空间，待核同款、库存、授权和样机。';
+  const room=limit-(price+addon)/(1-plan.reject)-p.pack;
+  const need=room>0?Math.max(min,Math.ceil(plan.setup/room-1e-9)):Infinity;
+  s+=need<=10?` 同价时至少 ${need} 台可过出厂线。`:' 同价下，首批做到 10 台也不够。';
+  if(Number.isFinite(m)&&Number.isFinite(d)){
+    const amortized=c+(m+d)/q;
+    el('amortized').textContent=yuan(amortized);el('space').textContent=yuan(sale-amortized);
+    if(amortized>limit+1e-9)s+=' 加摊销后仍超出目标。';
+  }else s+=' 未知一次性费用不按零处理。';
+  el('status').textContent=p.status+'　/　'+s;
+}
+function choose(){
+  const p=product();
+  el('price').value=p.ref??'';el('minimum').value=p.moq??'';
+  el('mold').value='';el('nre').value='';
+  el('message').value=`您好，想询 ${p.name} 同规格方案。${p.criteria} 验样要求：${p.test} 请分别报 1、5、10 台现模整机单价及后续 1000 台阶梯价，含必要电源、配件、装配、厂测、基本包装。请附尺寸、颜色、功能实拍、保护和检测资料。列出差异、起订量、内销授权、税运、交期、有效期、返修条款。模具、改色、打板、程序和工装费单列，无则写 0。`;
+  recalc();
+}
+plan.items.forEach((p,i)=>el('item').add(new Option(p.name,i)));
+el('form').oninput=e=>{if(e.target!==el('item'))recalc();};
+el('item').onchange=choose;
+el('form').onsubmit=e=>e.preventDefault();
+el('copy').onclick=async()=>{
+  try{await navigator.clipboard.writeText(el('message').value);el('receipt').textContent='已复制，不含内部成本和限价。';}
+  catch{el('message').select();el('receipt').textContent='浏览器未允许自动复制。内容已选中，请按 Ctrl/Cmd+C。';}
+};
+el('item').value='3';choose();
+</script></body></html>
