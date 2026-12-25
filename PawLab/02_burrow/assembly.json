@@ -1,0 +1,1000 @@
+{
+  "view": {
+    "center": [
+      0,
+      0,
+      27
+    ],
+    "width": 266,
+    "az": 25,
+    "el": 27
+  },
+  "nodes": [
+    {
+      "label": "单节 AA 座",
+      "color": "223142",
+      "delta": [
+        0,
+        0,
+        -15
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "5 号电池",
+      "color": "81A0B3",
+      "delta": [
+        0,
+        0,
+        -15
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "电池正端",
+      "color": "D7A452",
+      "delta": [
+        0,
+        0,
+        -15
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "detail",
+      "code": "",
+      "check": false
+    },
+    {
+      "label": "单节 AA 座",
+      "color": "223142",
+      "delta": [
+        0,
+        0,
+        -15
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "5 号电池",
+      "color": "81A0B3",
+      "delta": [
+        0,
+        0,
+        -15
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "电池正端",
+      "color": "D7A452",
+      "delta": [
+        0,
+        0,
+        -15
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "detail",
+      "code": "",
+      "check": false
+    },
+    {
+      "label": "单节 AA 座",
+      "color": "223142",
+      "delta": [
+        0,
+        0,
+        -15
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "5 号电池",
+      "color": "81A0B3",
+      "delta": [
+        0,
+        0,
+        -15
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "电池正端",
+      "color": "D7A452",
+      "delta": [
+        0,
+        0,
+        -15
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "detail",
+      "code": "",
+      "check": false
+    },
+    {
+      "label": "M7 常开按钮",
+      "color": "223142",
+      "delta": [
+        0,
+        -12,
+        0
+      ],
+      "group": "case",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "按钮帽",
+      "color": "BACE86",
+      "delta": [
+        0,
+        -12,
+        0
+      ],
+      "group": "case",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "电源拨档",
+      "color": "223142",
+      "delta": [
+        18,
+        0,
+        0
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "拨杆",
+      "color": "223142",
+      "delta": [
+        18,
+        0,
+        0
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "XIAO ESP32C3",
+      "color": "247B75",
+      "delta": [
+        0,
+        -23,
+        -8
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "USB-C 座",
+      "color": "AFBCC9",
+      "delta": [
+        0,
+        -23,
+        -8
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "射频罩",
+      "color": "AFBCC9",
+      "delta": [
+        0,
+        -23,
+        -8
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "USB-C 内舌",
+      "color": "223142",
+      "delta": [
+        0,
+        -23,
+        -8
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "detail",
+      "code": "",
+      "check": false
+    },
+    {
+      "label": "焊盘",
+      "color": "D7A452",
+      "delta": [
+        0,
+        -23,
+        -8
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "detail",
+      "code": "",
+      "check": false
+    },
+    {
+      "label": "DRV8833 板",
+      "color": "344357",
+      "delta": [
+        24,
+        -8,
+        -8
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "H 桥",
+      "color": "223142",
+      "delta": [
+        24,
+        -8,
+        -8
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "驱动焊盘",
+      "color": "D7A452",
+      "delta": [
+        24,
+        -8,
+        -8
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "detail",
+      "code": "",
+      "check": false
+    },
+    {
+      "label": "稳压模块 5V",
+      "color": "3A7A8C",
+      "delta": [
+        -29,
+        0,
+        -6
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "N20 电机",
+      "color": "AFBCC9",
+      "delta": [
+        0,
+        0,
+        21
+      ],
+      "group": "drive",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "减速箱",
+      "color": "D7A452",
+      "delta": [
+        0,
+        0,
+        21
+      ],
+      "group": "drive",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "轴肩与 D 轴",
+      "color": "AFBCC9",
+      "delta": [
+        0,
+        0,
+        21
+      ],
+      "group": "drive",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "齿箱接缝",
+      "color": "88613C",
+      "delta": [
+        0,
+        0,
+        21
+      ],
+      "group": "drive",
+      "motion": "",
+      "kind": "detail",
+      "code": "",
+      "check": false
+    },
+    {
+      "label": "齿箱接缝",
+      "color": "88613C",
+      "delta": [
+        0,
+        0,
+        21
+      ],
+      "group": "drive",
+      "motion": "",
+      "kind": "detail",
+      "code": "",
+      "check": false
+    },
+    {
+      "label": "端盖",
+      "color": "223142",
+      "delta": [
+        0,
+        0,
+        21
+      ],
+      "group": "drive",
+      "motion": "",
+      "kind": "detail",
+      "code": "",
+      "check": false
+    },
+    {
+      "label": "带电池定位底盘",
+      "color": "FCFCFF",
+      "delta": [
+        0,
+        0,
+        -27
+      ],
+      "group": "base",
+      "motion": "",
+      "kind": "print",
+      "code": "B1_chassis",
+      "check": true
+    },
+    {
+      "label": "放射齿裙边",
+      "color": "FCFCFF",
+      "delta": [
+        0,
+        0,
+        2
+      ],
+      "group": "case",
+      "motion": "",
+      "kind": "print",
+      "code": "B2_fins",
+      "check": true
+    },
+    {
+      "label": "八口导向盖",
+      "color": "BACE86",
+      "delta": [
+        0,
+        0,
+        76
+      ],
+      "group": "cover",
+      "motion": "",
+      "kind": "print",
+      "code": "B3_eight",
+      "check": true
+    },
+    {
+      "label": "倒挂电机座",
+      "color": "FCFCFF",
+      "delta": [
+        0,
+        0,
+        12
+      ],
+      "group": "drive",
+      "motion": "",
+      "kind": "print",
+      "code": "B4_saddle",
+      "check": true
+    },
+    {
+      "label": "PTFE 止推环",
+      "color": "FFFAEF",
+      "delta": [
+        0,
+        0,
+        -6
+      ],
+      "group": "base",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "双轨凸轮",
+      "color": "F3AC5E",
+      "delta": [
+        0,
+        0,
+        4
+      ],
+      "group": "rotor",
+      "motion": "cam",
+      "kind": "print",
+      "code": "B5_cam",
+      "check": true
+    },
+    {
+      "label": "横向推杆",
+      "color": "FCFCFF",
+      "delta": [
+        12.0,
+        0.0,
+        37
+      ],
+      "group": "rotor",
+      "motion": "side0",
+      "kind": "print",
+      "code": "B6_slide",
+      "check": true
+    },
+    {
+      "label": "竖直顶杆",
+      "color": "FCFCFF",
+      "delta": [
+        4.242640687119286,
+        4.242640687119285,
+        32
+      ],
+      "group": "rotor",
+      "motion": "lift0",
+      "kind": "print",
+      "code": "B7_lifter",
+      "check": true
+    },
+    {
+      "label": "横回位簧",
+      "color": "AFBCC9",
+      "delta": [
+        12.0,
+        0.0,
+        37
+      ],
+      "group": "rotor",
+      "motion": "springH0",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "竖回位簧",
+      "color": "AFBCC9",
+      "delta": [
+        4.242640687119286,
+        4.242640687119285,
+        32
+      ],
+      "group": "rotor",
+      "motion": "springV0",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "软羽片",
+      "color": "FFFAEF",
+      "delta": [
+        12.0,
+        0.0,
+        37
+      ],
+      "group": "soft",
+      "motion": "side0",
+      "kind": "buy",
+      "code": "",
+      "check": false
+    },
+    {
+      "label": "顶孔软标",
+      "color": "FFFAEF",
+      "delta": [
+        4.242640687119286,
+        4.242640687119285,
+        32
+      ],
+      "group": "soft",
+      "motion": "lift0",
+      "kind": "buy",
+      "code": "",
+      "check": false
+    },
+    {
+      "label": "横向推杆",
+      "color": "FCFCFF",
+      "delta": [
+        7.347880794884119e-16,
+        12.0,
+        37
+      ],
+      "group": "rotor",
+      "motion": "side1",
+      "kind": "print",
+      "code": "B6_slide",
+      "check": true
+    },
+    {
+      "label": "竖直顶杆",
+      "color": "FCFCFF",
+      "delta": [
+        -4.242640687119285,
+        4.242640687119286,
+        32
+      ],
+      "group": "rotor",
+      "motion": "lift1",
+      "kind": "print",
+      "code": "B7_lifter",
+      "check": true
+    },
+    {
+      "label": "横回位簧",
+      "color": "AFBCC9",
+      "delta": [
+        7.347880794884119e-16,
+        12.0,
+        37
+      ],
+      "group": "rotor",
+      "motion": "springH1",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "竖回位簧",
+      "color": "AFBCC9",
+      "delta": [
+        -4.242640687119285,
+        4.242640687119286,
+        32
+      ],
+      "group": "rotor",
+      "motion": "springV1",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "软羽片",
+      "color": "FFFAEF",
+      "delta": [
+        7.347880794884119e-16,
+        12.0,
+        37
+      ],
+      "group": "soft",
+      "motion": "side1",
+      "kind": "buy",
+      "code": "",
+      "check": false
+    },
+    {
+      "label": "顶孔软标",
+      "color": "FFFAEF",
+      "delta": [
+        -4.242640687119285,
+        4.242640687119286,
+        32
+      ],
+      "group": "soft",
+      "motion": "lift1",
+      "kind": "buy",
+      "code": "",
+      "check": false
+    },
+    {
+      "label": "横向推杆",
+      "color": "FCFCFF",
+      "delta": [
+        -12.0,
+        1.4695761589768238e-15,
+        37
+      ],
+      "group": "rotor",
+      "motion": "side2",
+      "kind": "print",
+      "code": "B6_slide",
+      "check": true
+    },
+    {
+      "label": "竖直顶杆",
+      "color": "FCFCFF",
+      "delta": [
+        -4.242640687119286,
+        -4.242640687119285,
+        32
+      ],
+      "group": "rotor",
+      "motion": "lift2",
+      "kind": "print",
+      "code": "B7_lifter",
+      "check": true
+    },
+    {
+      "label": "横回位簧",
+      "color": "AFBCC9",
+      "delta": [
+        -12.0,
+        1.4695761589768238e-15,
+        37
+      ],
+      "group": "rotor",
+      "motion": "springH2",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "竖回位簧",
+      "color": "AFBCC9",
+      "delta": [
+        -4.242640687119286,
+        -4.242640687119285,
+        32
+      ],
+      "group": "rotor",
+      "motion": "springV2",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "软羽片",
+      "color": "FFFAEF",
+      "delta": [
+        -12.0,
+        1.4695761589768238e-15,
+        37
+      ],
+      "group": "soft",
+      "motion": "side2",
+      "kind": "buy",
+      "code": "",
+      "check": false
+    },
+    {
+      "label": "顶孔软标",
+      "color": "FFFAEF",
+      "delta": [
+        -4.242640687119286,
+        -4.242640687119285,
+        32
+      ],
+      "group": "soft",
+      "motion": "lift2",
+      "kind": "buy",
+      "code": "",
+      "check": false
+    },
+    {
+      "label": "横向推杆",
+      "color": "FCFCFF",
+      "delta": [
+        -2.204364238465236e-15,
+        -12.0,
+        37
+      ],
+      "group": "rotor",
+      "motion": "side3",
+      "kind": "print",
+      "code": "B6_slide",
+      "check": true
+    },
+    {
+      "label": "竖直顶杆",
+      "color": "FCFCFF",
+      "delta": [
+        4.242640687119284,
+        -4.242640687119286,
+        32
+      ],
+      "group": "rotor",
+      "motion": "lift3",
+      "kind": "print",
+      "code": "B7_lifter",
+      "check": true
+    },
+    {
+      "label": "横回位簧",
+      "color": "AFBCC9",
+      "delta": [
+        -2.204364238465236e-15,
+        -12.0,
+        37
+      ],
+      "group": "rotor",
+      "motion": "springH3",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "竖回位簧",
+      "color": "AFBCC9",
+      "delta": [
+        4.242640687119284,
+        -4.242640687119286,
+        32
+      ],
+      "group": "rotor",
+      "motion": "springV3",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "软羽片",
+      "color": "FFFAEF",
+      "delta": [
+        -2.204364238465236e-15,
+        -12.0,
+        37
+      ],
+      "group": "soft",
+      "motion": "side3",
+      "kind": "buy",
+      "code": "",
+      "check": false
+    },
+    {
+      "label": "顶孔软标",
+      "color": "FFFAEF",
+      "delta": [
+        4.242640687119284,
+        -4.242640687119286,
+        32
+      ],
+      "group": "soft",
+      "motion": "lift3",
+      "kind": "buy",
+      "code": "",
+      "check": false
+    }
+  ],
+  "parts": {
+    "B1_chassis": {
+      "index": 28,
+      "label": "带电池定位底盘",
+      "color": "FCFCFF",
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "note": "平面贴床",
+      "size": [
+        203.0,
+        203.0,
+        6.5
+      ],
+      "triangles": 4276,
+      "cc": 102.02,
+      "area": 686.91,
+      "bed_mm2": 29475.36,
+      "count": 1
+    },
+    "B2_fins": {
+      "index": 29,
+      "label": "放射齿裙边",
+      "color": "FCFCFF",
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "note": "齿向上，内挑檐下局部支撑",
+      "size": [
+        208.0,
+        208.0,
+        27.3
+      ],
+      "triangles": 8562,
+      "cc": 113.142,
+      "area": 650.65,
+      "bed_mm2": 2677.07,
+      "count": 1
+    },
+    "B3_eight": {
+      "index": 30,
+      "label": "八口导向盖",
+      "color": "BACE86",
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "note": "顶面朝上，四柱落床加帽檐；内顶和横槽用可拆支撑",
+      "size": [
+        160.0,
+        160.0,
+        51.3
+      ],
+      "triangles": 16516,
+      "cc": 156.423,
+      "area": 849.76,
+      "bed_mm2": 172.15,
+      "count": 1
+    },
+    "B4_saddle": {
+      "index": 31,
+      "label": "倒挂电机座",
+      "color": "FCFCFF",
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "note": "小轴孔朝下，耳片下支撑",
+      "size": [
+        33.0,
+        15.0,
+        30.6
+      ],
+      "triangles": 1432,
+      "cc": 4.004,
+      "area": 38.26,
+      "bed_mm2": 214.36,
+      "count": 1
+    },
+    "B5_cam": {
+      "index": 33,
+      "label": "双轨凸轮",
+      "color": "F3AC5E",
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "note": "平底向下；两条轨道不可留支撑痕",
+      "size": [
+        130.0,
+        130.0,
+        33.5
+      ],
+      "triangles": 7824,
+      "cc": 125.938,
+      "area": 388.71,
+      "bed_mm2": 12455.28,
+      "count": 1
+    },
+    "B6_slide": {
+      "index": 34,
+      "label": "横向推杆",
+      "color": "FCFCFF",
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "note": "方块平贴，细杆下局部支撑",
+      "size": [
+        46.0,
+        7.9,
+        7.8
+      ],
+      "triangles": 788,
+      "cc": 1.571,
+      "area": 11.47,
+      "bed_mm2": 135.46,
+      "count": 4
+    },
+    "B7_lifter": {
+      "index": 35,
+      "label": "竖直顶杆",
+      "color": "FCFCFF",
+      "rot": [
+        180,
+        0,
+        0
+      ],
+      "note": "软标孔向下，加帽檐；肩部留支撑",
+      "size": [
+        11.7,
+        11.7,
+        30.0
+      ],
+      "triangles": 2246,
+      "cc": 1.349,
+      "area": 9.72,
+      "bed_mm2": 37.92,
+      "count": 4
+    }
+  },
+  "gaps": [],
+  "sweeps": [
+    [
+      "凸轮 / 固定盖及电机座",
+      120,
+      0.7,
+      0.55
+    ],
+    [
+      "横推杆 / 导轨全程",
+      27,
+      0.3,
+      0.25
+    ],
+    [
+      "顶杆 / 导管全程",
+      25,
+      0.35,
+      0.25
+    ]
+  ],
+  "checked": [
+    41,
+    135
+  ]
+}

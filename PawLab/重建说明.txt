@@ -1,0 +1,57 @@
+PAW LAB / R1    七款机构试制工程
+
+新手不必执行下列命令。先把整个压缩包解压到本地，用浏览器打开 index.html。
+每款的「说明书.html」用到同一目录的图片、model.js、operation.mp4 和上级的
+viewer.js、paper.css。不要只拷走 HTML。浏览器不支持 WebGL 时仍可看静态分解图。
+单独播放用系统播放器打开 operation.mp4。每款的 STL.zip 只给打印店，含试孔片、
+打印清单及单件 STL；不含硬件和程序。颜色不保存在 STL 内，按打印表的 HEX 选料。
+
+工程内容
+  *.blend                Blender 5.3 毫米制装配，含 8 段可拖动关键帧，首帧为装配坐标
+  STL/                   每种打印件一份，按打印清单复制份数，均已定向落床
+  main.py                该款专用 XIAO ESP32C3 MicroPython 入口，勿混刷
+  assembly.json          部件类别、网格计量、装配检查与姿态间隙
+  bench.json             受力模型参数、筛选比值与越界对照
+  load_cases.csv         输入 / 输出 / 各项比值 / 总判定；首行标称，末行越界
+  trace.csv              标称工况的计算曲线，不是传感器记录
+  试装记录.csv             空表，由打样人员填写，不要用计算值冒充实测
+
+复现方式（工程人员）
+在副本执行。以 macOS ARM、Python 3.9、Blender 5.3.1 为例。下列生成命令会
+重建同名输出；自行指定有足够空间的、独立的临时目录。模型与报告在上级产品目录。
+
+  cd source
+  python3 -m venv /tmp/paw-r1-env
+  /tmp/paw-r1-env/bin/python -m pip install -r requirements.txt
+  /tmp/paw-r1-env/bin/python -B build.py /tmp/paw-r1-work
+  /tmp/paw-r1-env/bin/python -B bench.py
+  /tmp/paw-r1-env/bin/python -B test_control.py
+  /Applications/Blender.app/Contents/MacOS/Blender -b --factory-startup --python-exit-code 1 -P studio.py -- /tmp/paw-r1-work book
+  /Applications/Blender.app/Contents/MacOS/Blender -b --factory-startup --python-exit-code 1 -P studio.py -- /tmp/paw-r1-work frames
+  /tmp/paw-r1-env/bin/python -B movie.py /tmp/paw-r1-work
+  /tmp/paw-r1-env/bin/python -B guide.py /tmp/paw-r1-work
+  /tmp/paw-r1-env/bin/python -B release.py
+
+仅复算：在已安装依赖的环境中进入 source，执行 python -B bench.py。
+结果写回 CSV、JSON。若需同步网页，先有 build.py 的临时数据，再重跑 guide.py。
+book、frames 与 movie.py 后可附加编号（如 1 7）只出指定款。旁白由本地 macOS
+的 say / Tingting 合成，字幕用 Hiragino Sans GB，其他系统要替换这两处。
+MP4 1536×864，网页另备 WebM 1280×720；12 fps，每款 576 帧，8 章各 6 秒。
+两个文件内容相同，适配不同浏览器；48 秒的演示不代替实物测试。
+
+建模路径：parts.py 封装 Manifold 实体、独立 STL 导出及回读检查；rotary.py、
+followers.py、comet.py、clamps.py 是尺寸与结构源。build.py 把同一装配几何传给
+Blender。studio.py 用 bpy 创建材质、集合、灯光、摄影机与运动关键帧，渲染图及
+三维操作序列。网页网格为量化的浏览副本，不应转成打印件。Blender 中看到的
+采购件、线束示意与展示道具不属于打印清单。更改配合请改实体源，重跑关联步骤，
+不要在整机上缩放，不要靠移动动画消除实体干涉。
+
+假设与边界
+  01–07 依次为轨道、抓地鼠、甜筒、滚球、弹跳门夹、桌夹、猫头。
+  图片、介绍提供外观和动作线索，未提供工厂 CAD、拆机尺寸或公差。
+  配合、传动、线路均为独立的试制设计。没有声称复现原厂内部或商标。
+  计算使用理想刚体、离散位置、简化载荷、额定工作点及假设摩擦系数；
+  轮廓接触、弹绳响应、夹持及制动等各自采用不同简化模型，参见各款说明书。
+  测得的实际输入超出报告范围须重算。未模拟咬扯、毛发缠绕、软组织损伤、
+  随机冲撞、电池及热管理、3D 打印层间疲劳。控制逻辑测试为主机模拟输入，
+  不是实板编译、传感器校准或电机带载保证。任何实物试验只在隔离台架开展。

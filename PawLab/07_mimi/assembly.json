@@ -1,0 +1,644 @@
+{
+  "view": {
+    "center": [
+      0,
+      0,
+      59
+    ],
+    "width": 335,
+    "az": 43,
+    "el": 26
+  },
+  "nodes": [
+    {
+      "label": "M4 蘑菇吸盘",
+      "color": "BDE7F0",
+      "delta": [
+        0,
+        0,
+        -26
+      ],
+      "group": "base",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "吸盘螺柱",
+      "color": "AFBCC9",
+      "delta": [
+        0,
+        0,
+        -26
+      ],
+      "group": "base",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "M4 螺母",
+      "color": "AFBCC9",
+      "delta": [
+        0,
+        0,
+        -26
+      ],
+      "group": "base",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "M4 蘑菇吸盘",
+      "color": "BDE7F0",
+      "delta": [
+        0,
+        0,
+        -26
+      ],
+      "group": "base",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "吸盘螺柱",
+      "color": "AFBCC9",
+      "delta": [
+        0,
+        0,
+        -26
+      ],
+      "group": "base",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "M4 螺母",
+      "color": "AFBCC9",
+      "delta": [
+        0,
+        0,
+        -26
+      ],
+      "group": "base",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "XIAO ESP32C3",
+      "color": "247B75",
+      "delta": [
+        -24,
+        -22,
+        0
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "USB-C 座",
+      "color": "AFBCC9",
+      "delta": [
+        -24,
+        -22,
+        0
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "射频罩",
+      "color": "AFBCC9",
+      "delta": [
+        -24,
+        -22,
+        0
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "USB-C 内舌",
+      "color": "223142",
+      "delta": [
+        -24,
+        -22,
+        0
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "detail",
+      "code": "",
+      "check": false
+    },
+    {
+      "label": "焊盘",
+      "color": "D7A452",
+      "delta": [
+        -24,
+        -22,
+        0
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "detail",
+      "code": "",
+      "check": false
+    },
+    {
+      "label": "AM312 探头",
+      "color": "FCFCFF",
+      "delta": [
+        0,
+        -26,
+        0
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "电源拨档",
+      "color": "223142",
+      "delta": [
+        25,
+        -20,
+        0
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "拨杆",
+      "color": "223142",
+      "delta": [
+        25,
+        -20,
+        0
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "带保护成品电池包",
+      "color": "9DA8B6",
+      "delta": [
+        0,
+        26,
+        -10
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "包边",
+      "color": "D7A452",
+      "delta": [
+        0,
+        26,
+        -10
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "detail",
+      "code": "",
+      "check": false
+    },
+    {
+      "label": "DRV8833 板",
+      "color": "344357",
+      "delta": [
+        14,
+        -28,
+        -8
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "H 桥",
+      "color": "223142",
+      "delta": [
+        14,
+        -28,
+        -8
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "驱动焊盘",
+      "color": "D7A452",
+      "delta": [
+        14,
+        -28,
+        -8
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "detail",
+      "code": "",
+      "check": false
+    },
+    {
+      "label": "N20 电机",
+      "color": "AFBCC9",
+      "delta": [
+        0,
+        0,
+        -22
+      ],
+      "group": "drive",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "减速箱",
+      "color": "D7A452",
+      "delta": [
+        0,
+        0,
+        -22
+      ],
+      "group": "drive",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "轴肩与 D 轴",
+      "color": "AFBCC9",
+      "delta": [
+        0,
+        0,
+        -22
+      ],
+      "group": "drive",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "齿箱接缝",
+      "color": "88613C",
+      "delta": [
+        0,
+        0,
+        -22
+      ],
+      "group": "drive",
+      "motion": "",
+      "kind": "detail",
+      "code": "",
+      "check": false
+    },
+    {
+      "label": "齿箱接缝",
+      "color": "88613C",
+      "delta": [
+        0,
+        0,
+        -22
+      ],
+      "group": "drive",
+      "motion": "",
+      "kind": "detail",
+      "code": "",
+      "check": false
+    },
+    {
+      "label": "端盖",
+      "color": "223142",
+      "delta": [
+        0,
+        0,
+        -22
+      ],
+      "group": "drive",
+      "motion": "",
+      "kind": "detail",
+      "code": "",
+      "check": false
+    },
+    {
+      "label": "花瓣吸盘底板",
+      "color": "ACDFCA",
+      "delta": [
+        0,
+        0,
+        -16
+      ],
+      "group": "base",
+      "motion": "",
+      "kind": "print",
+      "code": "F1_foot",
+      "check": true
+    },
+    {
+      "label": "南瓜纹固定座",
+      "color": "ACDFCA",
+      "delta": [
+        0,
+        0,
+        0
+      ],
+      "group": "case",
+      "motion": "",
+      "kind": "print",
+      "code": "F2_peony",
+      "check": true
+    },
+    {
+      "label": "6804ZZ",
+      "color": "AFBCC9",
+      "delta": [
+        0,
+        0,
+        13
+      ],
+      "group": "rotor",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "出杆护套",
+      "color": "ACDFCA",
+      "delta": [
+        0,
+        -25,
+        39
+      ],
+      "group": "rotor",
+      "motion": "cat",
+      "kind": "print",
+      "code": "F5_socket",
+      "check": true
+    },
+    {
+      "label": "包覆柔杆",
+      "color": "E7DEDF",
+      "delta": [
+        0,
+        -25,
+        39
+      ],
+      "group": "soft",
+      "motion": "cat",
+      "kind": "buy",
+      "code": "",
+      "check": false
+    },
+    {
+      "label": "短绒球",
+      "color": "FF9EBA",
+      "delta": [
+        0,
+        -25,
+        39
+      ],
+      "group": "soft",
+      "motion": "cat",
+      "kind": "buy",
+      "code": "",
+      "check": false
+    },
+    {
+      "label": "出杆护套",
+      "color": "ACDFCA",
+      "delta": [
+        0,
+        25,
+        39
+      ],
+      "group": "rotor",
+      "motion": "cat",
+      "kind": "print",
+      "code": "F5_socket",
+      "check": true
+    },
+    {
+      "label": "包覆柔杆",
+      "color": "E7DEDF",
+      "delta": [
+        0,
+        25,
+        39
+      ],
+      "group": "soft",
+      "motion": "cat",
+      "kind": "buy",
+      "code": "",
+      "check": false
+    },
+    {
+      "label": "短绒球",
+      "color": "FFE28C",
+      "delta": [
+        0,
+        25,
+        39
+      ],
+      "group": "soft",
+      "motion": "cat",
+      "kind": "buy",
+      "code": "",
+      "check": false
+    },
+    {
+      "label": "双臂转盘",
+      "color": "FFADB2",
+      "delta": [
+        0,
+        0,
+        26
+      ],
+      "group": "rotor",
+      "motion": "cat",
+      "kind": "print",
+      "code": "F3_turntable",
+      "check": true
+    },
+    {
+      "label": "浮雕猫头",
+      "color": "FFADB2",
+      "delta": [
+        0,
+        0,
+        58
+      ],
+      "group": "cover",
+      "motion": "cat",
+      "kind": "print",
+      "code": "F4_smile",
+      "check": true
+    }
+  ],
+  "parts": {
+    "F1_foot": {
+      "index": 25,
+      "label": "花瓣吸盘底板",
+      "color": "ACDFCA",
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "note": "平面贴床",
+      "size": [
+        108.37,
+        100.46,
+        9.85
+      ],
+      "triangles": 3692,
+      "cc": 27.717,
+      "area": 186.2,
+      "bed_mm2": 7170.38,
+      "count": 1
+    },
+    "F2_peony": {
+      "index": 26,
+      "label": "南瓜纹固定座",
+      "color": "ACDFCA",
+      "rot": [
+        180,
+        0,
+        0
+      ],
+      "note": "顶面朝下，曲面和探头口树支撑，轴承孔留净",
+      "size": [
+        111.08,
+        102.99,
+        35.3
+      ],
+      "triangles": 10740,
+      "cc": 88.81,
+      "area": 373.95,
+      "bed_mm2": 317.9,
+      "count": 1
+    },
+    "F5_socket": {
+      "index": 28,
+      "label": "出杆护套",
+      "color": "ACDFCA",
+      "rot": [
+        90,
+        0,
+        0
+      ],
+      "note": "宽端向下，贯孔不支撑",
+      "size": [
+        7.3,
+        7.3,
+        28.5
+      ],
+      "triangles": 896,
+      "cc": 0.577,
+      "area": 7.29,
+      "bed_mm2": 28.53,
+      "count": 2
+    },
+    "F3_turntable": {
+      "index": 34,
+      "label": "双臂转盘",
+      "color": "FFADB2",
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "note": "轴套朝下，盘底树支撑；D 孔清空",
+      "size": [
+        67.1,
+        67.1,
+        20.6
+      ],
+      "triangles": 5386,
+      "cc": 16.942,
+      "area": 94.93,
+      "bed_mm2": 301.99,
+      "count": 1
+    },
+    "F4_smile": {
+      "index": 35,
+      "label": "浮雕猫头",
+      "color": "FFADB2",
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "note": "开口朝下，耳尖朝上；内部和横孔树支撑",
+      "size": [
+        67.1,
+        67.42,
+        40.1
+      ],
+      "triangles": 12590,
+      "cc": 28.382,
+      "area": 180.63,
+      "bed_mm2": 776.04,
+      "count": 1
+    }
+  },
+  "gaps": [
+    [
+      "猫头 / 薄荷座",
+      5.957,
+      5
+    ]
+  ],
+  "sweeps": [
+    [
+      "双臂转盘 / 固定座",
+      90,
+      0.4,
+      0.3
+    ]
+  ],
+  "checked": [
+    25,
+    38
+  ]
+}

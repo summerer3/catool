@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Milo ｜ 环线追逐器 · 从零试制</title>
+<style>
+*{box-sizing:border-box}body{background:#edf3f9;color:#16344e;font:17px/1.8 system-ui,sans-serif;margin:auto;max-width:1040px;padding:3vw}
+section,header{background:white;border-radius:24px;padding:clamp(18px,4vw,42px);margin:20px 0}
+header{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center}
+h1{font-size:clamp(28px,4vw,46px);line-height:1.2}h2{margin:0 0 12px;line-height:1.4}h3,a{color:#155d85}
+img,video{width:100%;border-radius:16px}aside{padding:15px 20px;border-left:5px solid #f6ab53;background:#fff4df}
+table{border-collapse:collapse;width:100%}td,th{padding:9px;border-bottom:1px solid #dae5f0;text-align:left;overflow-wrap:anywhere}th{background:#eff5fa}
+li{margin-bottom:10px}ol,ul{padding-left:1.4em}small{letter-spacing:2px}code{color:#075874}
+@media(max-width:680px){header{grid-template-columns:1fr}body{font-size:15px}td,th{padding:5px}}
+@media print{body{background:white;padding:0;font-size:11pt}section{padding:8px}video{display:none}tr,h2,h3,aside{break-inside:avoid}h2,h3{break-after:avoid}}
+</style>
+<header><div><small>MILO　/　01　·　台架试制版</small><h1>让一根绳<br>跑过四个弯。</h1>
+一台动力机，三台随动轮。外接 5V 充电宝，无内置电池、激光或光学器件。<p>
+<a href="采购清单.csv">采购清单</a>　<a href="STL/">打印件</a>　<a href="main.py">固件</a>　<a href="Milo.blend">Blender</a></p></div>
+<img src="Milo.png" alt="一大三小蓝白模块，缩距展示，不代表实际布线"></header>
+<aside><b>先别让猫参与试机。</b> 这是依据六张外观图重构的工程原型，不是拆机复刻。尚未实物打印或验证拉力、卡爪、夹毛、噪声及吸盘抗掀翻能力。裸露绳圈与轮槽会缠绕，程序没有堵转或缠绕检测。完成机械防护、遇阻脱开和安全实测前，不用于活体玩耍。停机不等于断电。</aside>
+<section><h2>00　先看一遍，再动手</h2>
+<video controls playsinline preload="metadata" poster="Milo.png" src="操作演示.mp4"></video>
+<p><a href="操作演示.mp4">单独播放 64 秒无声字幕动画</a> · 00:08 辅轮 / 00:16 主轮 / 00:24 接线 / 00:32 底座 / 00:40 走绳 / 00:48 按键 / 00:56 收纳。视频是结构示意，精确尺寸以文字为准。</p>
+<h3>照片能告诉我们什么？</h3>
+蓝壳上方是两头宽、中间窄的槽轮。主机的按键和电源口提示动力来自这一台；其余三台只需改变绳的方向。这里用减速电机带动主轮，靠绳与槽底的摩擦拉动闭环，另外三个轮各用两枚轴承随动。上、下轮缘限制跳绳。按键改变电机每秒通电时间的比例，单向连续循环，不自动反转。照片无法确定原厂电路、尺寸和绳结形式，以下均为本版选型。
+</section>
+<section><h2>01　先买小件，别急着印四套</h2>
+<p>按<a href="采购清单.csv">清单</a>搜索，材料预算约 <b>128 元</b>（估算，非实时报价，不含工具、运费、充电宝和代打）。先买一颗电机、两个轴承、一个吸盘和开关。请卖家发尺寸图，核对下表后再下单。没有打印机就把 STL 和本页参数交给代打店。</p>
+<table><tr><th>文件 / 数量</th><th>核对实物（毫米）</th><th>打印方向</th></tr>
+<tr><td>A_drive × 1</td><td>主轮 Ø44×14；D 孔 Ø3.18，平面距中心 1.08，深 9</td><td>孔朝上，盲孔底朝床</td></tr>
+<tr><td>B_roller × 3</td><td>同尺寸，双面轴承孔 Ø13.16 深 5</td><td>圆面平放，下孔台阶局部支撑</td></tr>
+<tr><td>A_shell × 1</td><td>92×84×41；电机槽 12.4×10.4 深 27；按钮孔 Ø7.3</td><td>平整顶面朝床，开口朝上</td></tr>
+<tr><td>B_shell × 3</td><td>62×62×41；顶孔 Ø4.4</td><td>同上</td></tr>
+<tr><td>A_floor × 1<br>B_floor × 3</td><td>与对应壳同宽，厚 3；中心孔 Ø4.5</td><td>大面平放</td></tr></table>
+<p>共 12 件。文件单位 mm，切片按 100%，自动落到平台。用 PETG，0.4 喷嘴、0.2 层高、4 圈外壁、顶底各 5 层、壳板 25% 填充，轮子 60%。按线材标签设温。外壳选雾霾蓝 #91B9EA，轮子和底板选奶油白 #FFF5DE；直接用原色耗材，<b>不用采购油漆</b>，避免掉漆和污染轮槽。</p>
+<p>首轮只印 A_drive 和一只 B_roller。清掉支撑、毛刺和孔口翻边。D 轴对平面能手压装入且不空转；轴承能平直压到底、不晃、不自行掉出。过紧先清孔，再让代打店按孔径每次增加 0.1 mm 试印；过松则反向调整，不整体缩放、不靠胶灌孔。通过后再印余件。</p>
+</section>
+<section><h2>02　断电装轮</h2>
+<h3>B · 先装一只，转顺了再重复两次</h3>
+<ol><li>从轮一面用平块只压轴承外圈到齐平。翻面，放入 4 mm 长隔套，再压入第二枚 624ZZ。用螺杆穿过对中，勿敲打。</li>
+<li>从上往下依次是：<b>M4×28 螺钉头 → 1 mm 短垫套 → 上轴承内圈 → 4 mm 隔套 → 下轴承内圈 → 1 mm 短垫套 → 壳顶 → 壳内锁紧螺母</b>。垫套外径 6，只碰内圈。锁到螺纹穿过尼龙圈。手拨轮应顺滑、不蹭壳。锁紧就卡说明隔套长度或垫套外径不合，不要松螺丝凑合。</li></ol>
+<h3>A · 先试装，焊完电机再固定</h3>
+<ol><li>按钮从外向内穿入小孔，壳内锁螺母。电机宽边沿壳宽方向、轴朝上，从内部矩形槽推到底。齿箱端面贴紧壳内顶，轴肩须能通过 Ø7 孔。轴伸应在外面露出约 6 mm。</li>
+<li>确认尺寸后取出电机，按下一节接线。复装时在电机外壳和座口接缝少量点涂适用于 PETG 与金属的双组分环氧胶，避开轴、齿轮、散热孔和端子，按胶说明完全固化。装配时托住齿箱，不要用锤。</li>
+<li>将 1 mm 厚纸板临时垫在轮下，对准 D 形平面压上主轮后抽走纸板。有效咬合约 5 mm。四轮槽中心都应距底板下表面 52 mm。轻拉主轮若能轻易拔脱、存在偏摆或刮擦，停止试车并调整配合。</li></ol>
+</section>
+<section><h2>03　接线和写入程序</h2>
+<aside>只用 5V USB。不要用快充诱骗板，不接裸锂电池。先给单独的主控写程序，再拔线焊接。不会焊就把这张表交给维修店，不要带电试接。</aside>
+<ol><li>买带 Type-C 的 RP2040 Pico 兼容板，确认支持标准 Pico 固件、有 VBUS 引脚和双 CC 下拉。电脑安装 <a href="https://thonny.org/">Thonny</a>，从<a href="https://micropython.org/download/RPI_PICO/">MicroPython</a> 下载 Pico 的稳定版 UF2。按住 BOOTSEL 插入电脑数据线，再松开，拖 UF2 到 RPI-RP2 盘，等待自动重启。</li>
+<li>Thonny 右下角选 MicroPython (Raspberry Pi Pico)，打开本包的 <a href="main.py">main.py</a>，文件 → 另存为 → Raspberry Pi Pico → 根目录 <code>main.py</code>。重开板上文件确认已存。拔掉 USB。</li></ol>
+<table><tr><th>起点</th><th>接到</th><th>说明</th></tr>
+<tr><td>Pico VBUS</td><td>DRV8833 VM</td><td>USB 5V，不是 3V3 或 VSYS</td></tr>
+<tr><td>Pico GND</td><td>驱动 GND、按钮一脚</td><td>三者共地</td></tr>
+<tr><td>GP14 / GP15</td><td>AIN1 / AIN2</td><td>一一对应，按 GP 标号，不是排针序号</td></tr>
+<tr><td>GP16</td><td>按钮另一脚</td><td>常开，按下接地</td></tr>
+<tr><td>AOUT1 / AOUT2</td><td>电机两端</td><td>反向需断电交换这两根线</td></tr>
+<tr><td>BIN1、BIN2</td><td>GND</td><td>B 路输出悬空；选 nSLEEP 已上拉模块</td></tr>
+<tr><td>100 µF 电解电容</td><td>正接 VM，负接 GND</td><td>靠近驱动；带条纹端为负</td></tr>
+<tr><td>100 nF 无极性瓷片</td><td>跨接电机两端</td><td>贴近端子，减少干扰</td></tr></table>
+<p>电源和电机用 26AWG 软线，焊点套热缩管，电机两线绞合，远离按键线。断电用万用表通断档确认 VBUS 与 GND 不持续蜂鸣，按钮仅按下时导通。若持续短路、极性不确定或模块丝印不同，不接电。电机接好后只用充电宝试机，不从电脑端口拖电机。</p>
+</section>
+<section><h2>04　合壳与吸附</h2>
+<ol><li>四块底板分别让吸盘螺杆从下面穿过中心孔，上面加平垫、螺母锁紧。压扁吸盘后，底板离地仍需至少 5 mm，螺钉头不能触地。</li>
+<li>主机按钮朝自己。Type-C 线从左侧 16×17 缺口穿入，先插板再合盖，本版不是面板插座。主控横放在电机前方、接口朝左，板中心约在底板中心前方 15 mm。用绝缘泡棉固定，避开中心螺母；驱动放电机右侧。线缆内侧扎带作止退，不挤压插头。先干合检查按钮底部与电路留空、焊点不碰金属。</li>
+<li>每台从底面四角拧入 ST3×10，先对角轻拧，再拧到贴合即停。严禁用长螺钉顶穿外壳。擦净平整瓷砖和吸盘，压实排气，静置十分钟后逐台侧推，任何松动、翘起都不通电。避开地砖缝、地毯和通道。电源线留在环外。</li></ol>
+</section>
+<section><h2>05　绕绳和验收</h2>
+<p>用卷尺量<b>轮心</b>间距。先用普通线沿各轮槽外侧绕一圈做样长，再订等径无凸结闭环。不要打硬结、加金属扣或强拉弹力绳。四轮等径时，样长约等于轮心连线周长加 119 mm（绳中心半径约 19 mm）。</p>
+<table><tr><th>布局</th><th>示例轮距</th><th>样长约</th></tr>
+<tr><td>两点直线，两侧回程</td><td>800 mm</td><td>1719 mm</td></tr>
+<tr><td>三点等边三角</td><td>每边 700 mm</td><td>2219 mm</td></tr>
+<tr><td>四点矩形</td><td>800 × 600 mm</td><td>2919 mm</td></tr></table>
+<ol><li><b>空载：</b>不挂绳，轮旁无人手、头发或宠物。接充电宝应静止。长按 1.2 秒后松开启动；短按松开依次切换 45% → 65% → 85% → 45%。按住即暂停驱动，长按关机，开机计时 120 秒自动停止，换档不延时。实际转速随负载变化。若只嗡鸣不转立即拔电。</li>
+<li><b>断电绕绳：</b>先固定除最后一台外的模块，绳沿所有轮的外侧进入槽底，不交叉。向外移动最后一台到刚好消除松垂，再压住吸盘。轮高一致、绳不刮壳才继续。不用手强拧减速电机。</li>
+<li><b>无挂件试跑：</b>先低档 5 秒，停机并断电检查。再逐档观察十圈，最后验证两分钟自停。记录是否跳绳、主轮打滑、吸盘位移、机身发热、自动重启。任一异常立即拔电。打滑先清理槽和检查轴承，不要靠过度拉紧补救。若充电宝待机断电，换支持常开输出的款式。</li>
+<li><b>挂件：</b>通过前面测试后，断电，用细线将单层短软布标平缝在绳外侧，无外露线圈。先低速看它能否连续通过四个轮。羽毛、毛球需另验根部过轮空间与脱离力，本版未验证，不能直接把硬夹或毛球塞进槽内。卡顿立即停用。</li>
+<li><b>结束：</b>拔电，等轮停稳，掀吸盘边缘释放一台，松绳后取下。检查磨损和掉件，整套装盒收好。不能留绳圈给猫独处。</li></ol>
+<aside>数字检查范围：六种 STL 封闭性与法向、按键逻辑模拟。不是成品安全认证。模型中的吸盘、按钮、电机及螺钉是占位示意，不打印；电路与线束按表采购安装。保留整个目录，才能离线播放视频。可用浏览器打印为 PDF，视频仍需单独保留。</aside>
+</section></html>

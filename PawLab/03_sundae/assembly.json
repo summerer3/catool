@@ -1,0 +1,707 @@
+{
+  "view": {
+    "center": [
+      0,
+      0,
+      113
+    ],
+    "width": 269,
+    "az": 28,
+    "el": 16
+  },
+  "nodes": [
+    {
+      "label": "XIAO ESP32C3",
+      "color": "247B75",
+      "delta": [
+        0,
+        -12,
+        -18
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "USB-C 座",
+      "color": "AFBCC9",
+      "delta": [
+        0,
+        -12,
+        -18
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "射频罩",
+      "color": "AFBCC9",
+      "delta": [
+        0,
+        -12,
+        -18
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "USB-C 内舌",
+      "color": "223142",
+      "delta": [
+        0,
+        -12,
+        -18
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "detail",
+      "code": "",
+      "check": false
+    },
+    {
+      "label": "焊盘",
+      "color": "D7A452",
+      "delta": [
+        0,
+        -12,
+        -18
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "detail",
+      "code": "",
+      "check": false
+    },
+    {
+      "label": "电源拨档",
+      "color": "223142",
+      "delta": [
+        0,
+        9,
+        -19
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "拨杆",
+      "color": "223142",
+      "delta": [
+        0,
+        9,
+        -19
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "带保护成品电池包",
+      "color": "9DA8B6",
+      "delta": [
+        28,
+        0,
+        -26
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "包边",
+      "color": "D7A452",
+      "delta": [
+        28,
+        0,
+        -26
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "detail",
+      "code": "",
+      "check": false
+    },
+    {
+      "label": "DRV8833 板",
+      "color": "344357",
+      "delta": [
+        -26,
+        0,
+        -26
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "H 桥",
+      "color": "223142",
+      "delta": [
+        -26,
+        0,
+        -26
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "驱动焊盘",
+      "color": "D7A452",
+      "delta": [
+        -26,
+        0,
+        -26
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "detail",
+      "code": "",
+      "check": false
+    },
+    {
+      "label": "M7 常开按钮",
+      "color": "223142",
+      "delta": [
+        0,
+        -23,
+        0
+      ],
+      "group": "case",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "蓝色按键帽",
+      "color": "78CDF6",
+      "delta": [
+        0,
+        -23,
+        0
+      ],
+      "group": "case",
+      "motion": "",
+      "kind": "print",
+      "code": "I2_paddle",
+      "check": true
+    },
+    {
+      "label": "M7 常开按钮",
+      "color": "223142",
+      "delta": [
+        0,
+        -23,
+        0
+      ],
+      "group": "case",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "蓝色按键帽",
+      "color": "78CDF6",
+      "delta": [
+        0,
+        -23,
+        0
+      ],
+      "group": "case",
+      "motion": "",
+      "kind": "print",
+      "code": "I2_paddle",
+      "check": true
+    },
+    {
+      "label": "N20 电机",
+      "color": "AFBCC9",
+      "delta": [
+        -28,
+        0,
+        16
+      ],
+      "group": "drive",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "减速箱",
+      "color": "D7A452",
+      "delta": [
+        -28,
+        0,
+        16
+      ],
+      "group": "drive",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "轴肩与 D 轴",
+      "color": "AFBCC9",
+      "delta": [
+        -28,
+        0,
+        16
+      ],
+      "group": "drive",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "齿箱接缝",
+      "color": "88613C",
+      "delta": [
+        -28,
+        0,
+        16
+      ],
+      "group": "drive",
+      "motion": "",
+      "kind": "detail",
+      "code": "",
+      "check": false
+    },
+    {
+      "label": "齿箱接缝",
+      "color": "88613C",
+      "delta": [
+        -28,
+        0,
+        16
+      ],
+      "group": "drive",
+      "motion": "",
+      "kind": "detail",
+      "code": "",
+      "check": false
+    },
+    {
+      "label": "端盖",
+      "color": "223142",
+      "delta": [
+        -28,
+        0,
+        16
+      ],
+      "group": "drive",
+      "motion": "",
+      "kind": "detail",
+      "code": "",
+      "check": false
+    },
+    {
+      "label": "罩内低头螺钉",
+      "color": "FF8895",
+      "delta": [
+        0,
+        0,
+        68
+      ],
+      "group": "cover",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "罩内低头螺钉",
+      "color": "FF8895",
+      "delta": [
+        0,
+        0,
+        68
+      ],
+      "group": "cover",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "罩内低头螺钉",
+      "color": "FF8895",
+      "delta": [
+        0,
+        0,
+        68
+      ],
+      "group": "cover",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "菱纹蛋筒杯",
+      "color": "FFFAEF",
+      "delta": [
+        0,
+        0,
+        -11
+      ],
+      "group": "case",
+      "motion": "",
+      "kind": "print",
+      "code": "I1_waffle",
+      "check": true
+    },
+    {
+      "label": "底部接口板",
+      "color": "FFFAEF",
+      "delta": [
+        0,
+        0,
+        -32
+      ],
+      "group": "base",
+      "motion": "",
+      "kind": "print",
+      "code": "I3_port",
+      "check": true
+    },
+    {
+      "label": "卷扬支架",
+      "color": "FCFCFF",
+      "delta": [
+        0,
+        0,
+        13
+      ],
+      "group": "drive",
+      "motion": "",
+      "kind": "print",
+      "code": "I4_cradle",
+      "check": true
+    },
+    {
+      "label": "带穿线孔卷筒",
+      "color": "78CDF6",
+      "delta": [
+        24,
+        0,
+        18
+      ],
+      "group": "rotor",
+      "motion": "reel",
+      "kind": "print",
+      "code": "I5_spool",
+      "check": true
+    },
+    {
+      "label": "草莓旋纹罩",
+      "color": "FF8895",
+      "delta": [
+        0,
+        0,
+        68
+      ],
+      "group": "cover",
+      "motion": "",
+      "kind": "print",
+      "code": "I6_cream",
+      "check": true
+    },
+    {
+      "label": "止挡及穿线座",
+      "color": "FCFCFF",
+      "delta": [
+        0,
+        0,
+        29
+      ],
+      "group": "drive",
+      "motion": "",
+      "kind": "print",
+      "code": "I7_eye",
+      "check": true
+    },
+    {
+      "label": "防脱伸缩嘴",
+      "color": "78CDF6",
+      "delta": [
+        0,
+        0,
+        51
+      ],
+      "group": "rotor",
+      "motion": "tip",
+      "kind": "print",
+      "code": "I8_tip",
+      "check": true
+    },
+    {
+      "label": "低力压簧",
+      "color": "AFBCC9",
+      "delta": [
+        0,
+        0,
+        38
+      ],
+      "group": "rotor",
+      "motion": "pop",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "卷线示意",
+      "color": "78CDF6",
+      "delta": [
+        24,
+        0,
+        18
+      ],
+      "group": "rotor",
+      "motion": "reel",
+      "kind": "detail",
+      "code": "",
+      "check": false
+    },
+    {
+      "label": "软线",
+      "color": "78CDF6",
+      "delta": [
+        0,
+        0,
+        51
+      ],
+      "group": "soft",
+      "motion": "thread",
+      "kind": "buy",
+      "code": "",
+      "check": false
+    },
+    {
+      "label": "无硬芯绒球",
+      "color": "78CDF6",
+      "delta": [
+        0,
+        0,
+        52
+      ],
+      "group": "soft",
+      "motion": "puff",
+      "kind": "buy",
+      "code": "",
+      "check": false
+    }
+  ],
+  "parts": {
+    "I2_paddle": {
+      "index": 13,
+      "label": "蓝色按键帽",
+      "color": "78CDF6",
+      "rot": [
+        -90,
+        0,
+        0
+      ],
+      "note": "背面小圆台朝下，圆边支撑",
+      "size": [
+        7.5,
+        14.8,
+        3.68
+      ],
+      "triangles": 724,
+      "cc": 0.339,
+      "area": 3.03,
+      "bed_mm2": 26.38,
+      "count": 2
+    },
+    "I1_waffle": {
+      "index": 25,
+      "label": "菱纹蛋筒杯",
+      "color": "FFFAEF",
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "note": "握柄底朝下，加 8 mm 帽檐；肩部与内平台支撑",
+      "size": [
+        80.8,
+        80.8,
+        151.8
+      ],
+      "triangles": 38044,
+      "cc": 91.063,
+      "area": 583.71,
+      "bed_mm2": 316.74,
+      "count": 1
+    },
+    "I3_port": {
+      "index": 26,
+      "label": "底部接口板",
+      "color": "FFFAEF",
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "note": "平面贴床",
+      "size": [
+        39.6,
+        39.6,
+        3.2
+      ],
+      "triangles": 2024,
+      "cc": 3.24,
+      "area": 27.03,
+      "bed_mm2": 840.98,
+      "count": 1
+    },
+    "I4_cradle": {
+      "index": 27,
+      "label": "卷扬支架",
+      "color": "FCFCFF",
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "note": "脚板向下，电机横孔可拆支撑",
+      "size": [
+        41.0,
+        25.0,
+        28.5
+      ],
+      "triangles": 1924,
+      "cc": 8.856,
+      "area": 59.82,
+      "bed_mm2": 992.22,
+      "count": 1
+    },
+    "I5_spool": {
+      "index": 28,
+      "label": "带穿线孔卷筒",
+      "color": "78CDF6",
+      "rot": [
+        0,
+        -90,
+        0
+      ],
+      "note": "轴孔向下，轮缘下支撑",
+      "size": [
+        30.0,
+        30.0,
+        11.8
+      ],
+      "triangles": 1988,
+      "cc": 2.961,
+      "area": 32.49,
+      "bed_mm2": 653.01,
+      "count": 1
+    },
+    "I6_cream": {
+      "index": 29,
+      "label": "草莓旋纹罩",
+      "color": "FF8895",
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "note": "开口朝下，内部树支撑，导筒清空",
+      "size": [
+        72.0,
+        72.0,
+        28.49
+      ],
+      "triangles": 10898,
+      "cc": 26.606,
+      "area": 177.98,
+      "bed_mm2": 652.84,
+      "count": 1
+    },
+    "I7_eye": {
+      "index": 30,
+      "label": "止挡及穿线座",
+      "color": "FCFCFF",
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "note": "平面贴床",
+      "size": [
+        37.0,
+        16.0,
+        2.5
+      ],
+      "triangles": 984,
+      "cc": 1.367,
+      "area": 14.2,
+      "bed_mm2": 546.81,
+      "count": 1
+    },
+    "I8_tip": {
+      "index": 31,
+      "label": "防脱伸缩嘴",
+      "color": "78CDF6",
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "note": "大法兰向下，孔内禁支撑",
+      "size": [
+        12.92,
+        12.92,
+        30.6
+      ],
+      "triangles": 1440,
+      "cc": 1.558,
+      "area": 13.76,
+      "bed_mm2": 124.82,
+      "count": 1
+    }
+  },
+  "gaps": [],
+  "sweeps": [
+    [
+      "卷筒 / 框架与壳",
+      90,
+      0.7,
+      0.55
+    ],
+    [
+      "喷嘴回程 / 罩内壁",
+      29,
+      0.325,
+      0.3
+    ]
+  ],
+  "checked": [
+    26,
+    30
+  ]
+}

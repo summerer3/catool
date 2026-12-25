@@ -1,0 +1,1152 @@
+{
+  "view": {
+    "center": [
+      0,
+      -6,
+      30
+    ],
+    "width": 422,
+    "az": 21,
+    "el": 32
+  },
+  "nodes": [
+    {
+      "label": "M4 蘑菇吸盘",
+      "color": "BDE7F0",
+      "delta": [
+        0,
+        0,
+        -26
+      ],
+      "group": "base",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "吸盘螺柱",
+      "color": "AFBCC9",
+      "delta": [
+        0,
+        0,
+        -26
+      ],
+      "group": "base",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "M4 螺母",
+      "color": "AFBCC9",
+      "delta": [
+        0,
+        0,
+        -26
+      ],
+      "group": "base",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "N20 电机",
+      "color": "AFBCC9",
+      "delta": [
+        0,
+        0,
+        -22
+      ],
+      "group": "drive",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "减速箱",
+      "color": "D7A452",
+      "delta": [
+        0,
+        0,
+        -22
+      ],
+      "group": "drive",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "轴肩与 D 轴",
+      "color": "AFBCC9",
+      "delta": [
+        0,
+        0,
+        -22
+      ],
+      "group": "drive",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "齿箱接缝",
+      "color": "88613C",
+      "delta": [
+        0,
+        0,
+        -22
+      ],
+      "group": "drive",
+      "motion": "",
+      "kind": "detail",
+      "code": "",
+      "check": false
+    },
+    {
+      "label": "齿箱接缝",
+      "color": "88613C",
+      "delta": [
+        0,
+        0,
+        -22
+      ],
+      "group": "drive",
+      "motion": "",
+      "kind": "detail",
+      "code": "",
+      "check": false
+    },
+    {
+      "label": "端盖",
+      "color": "223142",
+      "delta": [
+        0,
+        0,
+        -22
+      ],
+      "group": "drive",
+      "motion": "",
+      "kind": "detail",
+      "code": "",
+      "check": false
+    },
+    {
+      "label": "M7 常开按钮",
+      "color": "223142",
+      "delta": [
+        0,
+        0,
+        18
+      ],
+      "group": "cover",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "按钮帽",
+      "color": "FCFCFF",
+      "delta": [
+        0,
+        0,
+        18
+      ],
+      "group": "cover",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "状态灯",
+      "color": "44C2BC",
+      "delta": [
+        0,
+        0,
+        18
+      ],
+      "group": "cover",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "XIAO ESP32C3",
+      "color": "247B75",
+      "delta": [
+        -18,
+        -26,
+        -6
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "USB-C 座",
+      "color": "AFBCC9",
+      "delta": [
+        -18,
+        -26,
+        -6
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "射频罩",
+      "color": "AFBCC9",
+      "delta": [
+        -18,
+        -26,
+        -6
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "USB-C 内舌",
+      "color": "223142",
+      "delta": [
+        -18,
+        -26,
+        -6
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "detail",
+      "code": "",
+      "check": false
+    },
+    {
+      "label": "焊盘",
+      "color": "D7A452",
+      "delta": [
+        -18,
+        -26,
+        -6
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "detail",
+      "code": "",
+      "check": false
+    },
+    {
+      "label": "电源拨档",
+      "color": "223142",
+      "delta": [
+        24,
+        -20,
+        -9
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "拨杆",
+      "color": "223142",
+      "delta": [
+        24,
+        -20,
+        -9
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "带保护成品电池包",
+      "color": "9DA8B6",
+      "delta": [
+        0,
+        -20,
+        -16
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "包边",
+      "color": "D7A452",
+      "delta": [
+        0,
+        -20,
+        -16
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "detail",
+      "code": "",
+      "check": false
+    },
+    {
+      "label": "DRV8833 板",
+      "color": "344357",
+      "delta": [
+        26,
+        0,
+        0
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "H 桥",
+      "color": "223142",
+      "delta": [
+        26,
+        0,
+        0
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "驱动焊盘",
+      "color": "D7A452",
+      "delta": [
+        26,
+        0,
+        0
+      ],
+      "group": "circuit",
+      "motion": "",
+      "kind": "detail",
+      "code": "",
+      "check": false
+    },
+    {
+      "label": "主机底托",
+      "color": "FCFCFF",
+      "delta": [
+        0,
+        0,
+        -17
+      ],
+      "group": "base",
+      "motion": "",
+      "kind": "print",
+      "code": "A1_sole",
+      "check": true
+    },
+    {
+      "label": "主机蓝壳",
+      "color": "93B6EA",
+      "delta": [
+        0,
+        0,
+        8
+      ],
+      "group": "case",
+      "motion": "",
+      "kind": "print",
+      "code": "A2_shell",
+      "check": true
+    },
+    {
+      "label": "M3×10 平端止付",
+      "color": "223142",
+      "delta": [
+        0,
+        0,
+        26
+      ],
+      "group": "rotor",
+      "motion": "pulley0",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "成品硅胶平圈",
+      "color": "FFFAEF",
+      "delta": [
+        0,
+        0,
+        35
+      ],
+      "group": "rotor",
+      "motion": "pulley0",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "主动杯轮",
+      "color": "FCFCFF",
+      "delta": [
+        0,
+        0,
+        26
+      ],
+      "group": "rotor",
+      "motion": "pulley0",
+      "kind": "print",
+      "code": "A3_drum",
+      "check": true
+    },
+    {
+      "label": "M4 蘑菇吸盘",
+      "color": "BDE7F0",
+      "delta": [
+        0,
+        0,
+        -26
+      ],
+      "group": "base",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "吸盘螺柱",
+      "color": "AFBCC9",
+      "delta": [
+        0,
+        0,
+        -26
+      ],
+      "group": "base",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "M4 螺母",
+      "color": "AFBCC9",
+      "delta": [
+        0,
+        0,
+        -26
+      ],
+      "group": "base",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "辅机底托",
+      "color": "FCFCFF",
+      "delta": [
+        0,
+        0,
+        -17
+      ],
+      "group": "base",
+      "motion": "",
+      "kind": "print",
+      "code": "B1_sole",
+      "check": true
+    },
+    {
+      "label": "辅机蓝壳",
+      "color": "93B6EA",
+      "delta": [
+        0,
+        0,
+        8
+      ],
+      "group": "case",
+      "motion": "",
+      "kind": "print",
+      "code": "B2_shell",
+      "check": true
+    },
+    {
+      "label": "624ZZ",
+      "color": "AFBCC9",
+      "delta": [
+        0,
+        0,
+        15
+      ],
+      "group": "rotor",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "624ZZ",
+      "color": "AFBCC9",
+      "delta": [
+        0,
+        0,
+        28
+      ],
+      "group": "rotor",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "内圈隔套",
+      "color": "AFBCC9",
+      "delta": [
+        0,
+        0,
+        14
+      ],
+      "group": "rotor",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "内圈隔套",
+      "color": "AFBCC9",
+      "delta": [
+        0,
+        0,
+        20
+      ],
+      "group": "rotor",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "内圈隔套",
+      "color": "AFBCC9",
+      "delta": [
+        0,
+        0,
+        33
+      ],
+      "group": "rotor",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "M4×28 低头轴栓",
+      "color": "FCFCFF",
+      "delta": [
+        0,
+        0,
+        49
+      ],
+      "group": "rotor",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "防松螺母",
+      "color": "AFBCC9",
+      "delta": [
+        0,
+        0,
+        -3
+      ],
+      "group": "drive",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "双轴承导轮",
+      "color": "FCFCFF",
+      "delta": [
+        0,
+        0,
+        26
+      ],
+      "group": "rotor",
+      "motion": "pulley1",
+      "kind": "print",
+      "code": "B3_drum",
+      "check": true
+    },
+    {
+      "label": "M4 蘑菇吸盘",
+      "color": "BDE7F0",
+      "delta": [
+        0,
+        0,
+        -26
+      ],
+      "group": "base",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "吸盘螺柱",
+      "color": "AFBCC9",
+      "delta": [
+        0,
+        0,
+        -26
+      ],
+      "group": "base",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "M4 螺母",
+      "color": "AFBCC9",
+      "delta": [
+        0,
+        0,
+        -26
+      ],
+      "group": "base",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "辅机底托",
+      "color": "FCFCFF",
+      "delta": [
+        0,
+        0,
+        -17
+      ],
+      "group": "base",
+      "motion": "",
+      "kind": "print",
+      "code": "B1_sole",
+      "check": true
+    },
+    {
+      "label": "辅机蓝壳",
+      "color": "93B6EA",
+      "delta": [
+        0,
+        0,
+        8
+      ],
+      "group": "case",
+      "motion": "",
+      "kind": "print",
+      "code": "B2_shell",
+      "check": true
+    },
+    {
+      "label": "624ZZ",
+      "color": "AFBCC9",
+      "delta": [
+        0,
+        0,
+        15
+      ],
+      "group": "rotor",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "624ZZ",
+      "color": "AFBCC9",
+      "delta": [
+        0,
+        0,
+        28
+      ],
+      "group": "rotor",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "内圈隔套",
+      "color": "AFBCC9",
+      "delta": [
+        0,
+        0,
+        14
+      ],
+      "group": "rotor",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "内圈隔套",
+      "color": "AFBCC9",
+      "delta": [
+        0,
+        0,
+        20
+      ],
+      "group": "rotor",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "内圈隔套",
+      "color": "AFBCC9",
+      "delta": [
+        0,
+        0,
+        33
+      ],
+      "group": "rotor",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "M4×28 低头轴栓",
+      "color": "FCFCFF",
+      "delta": [
+        0,
+        0,
+        49
+      ],
+      "group": "rotor",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "防松螺母",
+      "color": "AFBCC9",
+      "delta": [
+        0,
+        0,
+        -3
+      ],
+      "group": "drive",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "双轴承导轮",
+      "color": "FCFCFF",
+      "delta": [
+        0,
+        0,
+        26
+      ],
+      "group": "rotor",
+      "motion": "pulley2",
+      "kind": "print",
+      "code": "B3_drum",
+      "check": true
+    },
+    {
+      "label": "M4 蘑菇吸盘",
+      "color": "BDE7F0",
+      "delta": [
+        0,
+        0,
+        -26
+      ],
+      "group": "base",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "吸盘螺柱",
+      "color": "AFBCC9",
+      "delta": [
+        0,
+        0,
+        -26
+      ],
+      "group": "base",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "M4 螺母",
+      "color": "AFBCC9",
+      "delta": [
+        0,
+        0,
+        -26
+      ],
+      "group": "base",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "辅机底托",
+      "color": "FCFCFF",
+      "delta": [
+        0,
+        0,
+        -17
+      ],
+      "group": "base",
+      "motion": "",
+      "kind": "print",
+      "code": "B1_sole",
+      "check": true
+    },
+    {
+      "label": "辅机蓝壳",
+      "color": "93B6EA",
+      "delta": [
+        0,
+        0,
+        8
+      ],
+      "group": "case",
+      "motion": "",
+      "kind": "print",
+      "code": "B2_shell",
+      "check": true
+    },
+    {
+      "label": "624ZZ",
+      "color": "AFBCC9",
+      "delta": [
+        0,
+        0,
+        15
+      ],
+      "group": "rotor",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "624ZZ",
+      "color": "AFBCC9",
+      "delta": [
+        0,
+        0,
+        28
+      ],
+      "group": "rotor",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "内圈隔套",
+      "color": "AFBCC9",
+      "delta": [
+        0,
+        0,
+        14
+      ],
+      "group": "rotor",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "内圈隔套",
+      "color": "AFBCC9",
+      "delta": [
+        0,
+        0,
+        20
+      ],
+      "group": "rotor",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "内圈隔套",
+      "color": "AFBCC9",
+      "delta": [
+        0,
+        0,
+        33
+      ],
+      "group": "rotor",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "M4×28 低头轴栓",
+      "color": "FCFCFF",
+      "delta": [
+        0,
+        0,
+        49
+      ],
+      "group": "rotor",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "防松螺母",
+      "color": "AFBCC9",
+      "delta": [
+        0,
+        0,
+        -3
+      ],
+      "group": "drive",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": true
+    },
+    {
+      "label": "双轴承导轮",
+      "color": "FCFCFF",
+      "delta": [
+        0,
+        0,
+        26
+      ],
+      "group": "rotor",
+      "motion": "pulley3",
+      "kind": "print",
+      "code": "B3_drum",
+      "check": true
+    },
+    {
+      "label": "示意闭环 · 展示缩距",
+      "color": "FFF7E7",
+      "delta": [
+        0,
+        0,
+        26
+      ],
+      "group": "soft",
+      "motion": "",
+      "kind": "buy",
+      "code": "",
+      "check": false
+    },
+    {
+      "label": "布绒标",
+      "color": "FFAF52",
+      "delta": [
+        0,
+        0,
+        26
+      ],
+      "group": "soft",
+      "motion": "flag",
+      "kind": "buy",
+      "code": "",
+      "check": false
+    }
+  ],
+  "parts": {
+    "A1_sole": {
+      "index": 24,
+      "label": "主机底托",
+      "color": "FCFCFF",
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "note": "平面贴床",
+      "size": [
+        76.7,
+        96.7,
+        21.4
+      ],
+      "triangles": 2884,
+      "cc": 26.463,
+      "area": 167.63,
+      "bed_mm2": 6690.91,
+      "count": 1
+    },
+    "A2_shell": {
+      "index": 25,
+      "label": "主机蓝壳",
+      "color": "93B6EA",
+      "rot": [
+        180,
+        0,
+        0
+      ],
+      "note": "蓝壳倒放；沉台、柱头与侧孔局部支撑",
+      "size": [
+        78.0,
+        98.0,
+        42.3
+      ],
+      "triangles": 5138,
+      "cc": 67.338,
+      "area": 415.3,
+      "bed_mm2": 3317.28,
+      "count": 1
+    },
+    "A3_drum": {
+      "index": 28,
+      "label": "主动杯轮",
+      "color": "FCFCFF",
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "note": "喇叭口向上，底部孔内禁支撑，外翻边树支撑；侧孔深处 Ø2.5 攻 M3×0.5",
+      "size": [
+        62.39,
+        62.39,
+        27.7
+      ],
+      "triangles": 8674,
+      "cc": 43.683,
+      "area": 120.37,
+      "bed_mm2": 2282.27,
+      "count": 1
+    },
+    "B1_sole": {
+      "index": 32,
+      "label": "辅机底托",
+      "color": "FCFCFF",
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "note": "平面贴床",
+      "size": [
+        54.7,
+        67.7,
+        3.2
+      ],
+      "triangles": 1628,
+      "cc": 10.568,
+      "area": 74.81,
+      "bed_mm2": 3302.48,
+      "count": 3
+    },
+    "B2_shell": {
+      "index": 33,
+      "label": "辅机蓝壳",
+      "color": "93B6EA",
+      "rot": [
+        180,
+        0,
+        0
+      ],
+      "note": "蓝壳倒放；沉台、柱头与侧孔局部支撑",
+      "size": [
+        56.0,
+        69.0,
+        42.3
+      ],
+      "triangles": 3768,
+      "cc": 42.144,
+      "area": 260.94,
+      "bed_mm2": 1519.82,
+      "count": 3
+    },
+    "B3_drum": {
+      "index": 41,
+      "label": "双轴承导轮",
+      "color": "FCFCFF",
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "note": "喇叭口向上，底部孔内禁支撑，外翻边树支撑",
+      "size": [
+        43.1,
+        43.1,
+        22.45
+      ],
+      "triangles": 6912,
+      "cc": 15.973,
+      "area": 63.7,
+      "bed_mm2": 1045.52,
+      "count": 3
+    }
+  },
+  "gaps": [
+    [
+      "A 底托 / 杯轮",
+      20.0,
+      19
+    ],
+    [
+      "B 底托 / 杯轮",
+      20.0,
+      19
+    ]
+  ],
+  "sweeps": [
+    [
+      "A 杯轮转一周 / 蓝壳",
+      72,
+      1.0,
+      0.89
+    ],
+    [
+      "B 杯轮转一周 / 蓝壳",
+      72,
+      1.0,
+      0.89
+    ]
+  ],
+  "checked": [
+    61,
+    91
+  ]
+}
